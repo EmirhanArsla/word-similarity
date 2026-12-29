@@ -1,3 +1,5 @@
+Türkçe | [English](README.en.md)
+
 # Kelime Benzerliği (C)
 
 Kullanıcının yazdığı kelimeye en çok benzeyen kelimeyi `Words.txt` listesinden bulan bir C programı. İki kişilik ekip projesi, proje raporu `1.Şube-9.Grub-Proje.docx` dosyasında.
